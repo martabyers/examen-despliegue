@@ -1,0 +1,16 @@
+
+# Ignorar datos persistentes de la base de datos (IMPORTANTE para limpieza)
+db_data/
+mysql/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs y archivos temporales
+*.log
+.vscode/
+.idea/
+
+# Si usaras un archivo de variables de entorno separado (opcional)
+.env
